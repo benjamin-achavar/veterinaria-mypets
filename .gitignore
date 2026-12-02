@@ -1,0 +1,11 @@
+# Sistema Operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Despliegue y dependencias locales
+.vercel/
+node_modules/
+*.log
