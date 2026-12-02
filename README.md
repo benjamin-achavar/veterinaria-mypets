@@ -1,10 +1,10 @@
 # 🐾 Veterinaria Móvil MyPets Chile
 
-[![Demo en Vivo](https://img.shields.io/badge/Demo%20en%20Vivo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://veterinaria-mypets.vercel.app)
+[![Demo en Vivo](https://img.shields.io/badge/Demo%20en%20Vivo-GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://benjamin-achavar.github.io/veterinaria-mypets/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![Responsive](https://img.shields.io/badge/Diseño-Responsivo-3ECDC4?style=for-the-badge)](https://veterinaria-mypets.vercel.app)
+[![Responsive](https://img.shields.io/badge/Diseño-Responsivo-3ECDC4?style=for-the-badge)](https://benjamin-achavar.github.io/veterinaria-mypets/)
 [![License: MIT](https://img.shields.io/badge/Licencia-MIT-yellow.svg?style=for-the-badge)](./LICENSE)
 
 Landing page responsiva desarrollada para **Veterinaria Móvil MyPets Chile**, orientada a la presentación de servicios médicos veterinarios a domicilio para perros, gatos y mascotas, con diseño moderno, animaciones fluidas y contacto directo para agendar atención.
@@ -21,7 +21,7 @@ Landing page responsiva desarrollada para **Veterinaria Móvil MyPets Chile**, o
 
 ## 🌐 Demo en Vivo
 
-- **Sitio desplegado en Vercel:** [https://veterinaria-mypets.vercel.app](https://veterinaria-mypets.vercel.app)
+- **Sitio publicado en GitHub Pages:** [https://benjamin-achavar.github.io/veterinaria-mypets/](https://benjamin-achavar.github.io/veterinaria-mypets/)
 
 ---
 
@@ -74,7 +74,7 @@ npx serve .
 - **CSS3** (Custom Properties, Flexbox, Grid, `@keyframes` y diseño responsivo).
 - **JavaScript Vanilla (ES6+)** (`IntersectionObserver`, eventos de scroll y navegación).
 - **Google Fonts (`Poppins`)** y **Font Awesome 6**.
-- **Despliegue:** [Vercel](https://vercel.com/).
+- **Despliegue:** [GitHub Pages](https://benjamin-achavar.github.io/veterinaria-mypets/).
 
 ---
 
