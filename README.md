@@ -4,10 +4,18 @@
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![Responsive](https://img.shields.io/badge/Diseño-Responsivo-3ECDC4?style=for-the-badge)](#)
+[![Responsive](https://img.shields.io/badge/Diseño-Responsivo-3ECDC4?style=for-the-badge)](https://veterinaria-mypets.vercel.app)
 [![License: MIT](https://img.shields.io/badge/Licencia-MIT-yellow.svg?style=for-the-badge)](./LICENSE)
 
 Landing page responsiva desarrollada para **Veterinaria Móvil MyPets Chile**, orientada a la presentación de servicios médicos veterinarios a domicilio para perros, gatos y mascotas, con diseño moderno, animaciones fluidas y contacto directo para agendar atención.
+
+---
+
+## 🖼️ Vista Previa
+
+<p align="center">
+  <img src="./docs/images/desktop-hero.png" width="760" alt="Veterinaria Móvil MyPets Chile — Vista Principal" />
+</p>
 
 ---
 
